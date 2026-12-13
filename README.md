@@ -24,5 +24,5 @@ Python · PyTorch · Hugging Face · scikit-learn · NumPy / SciPy / pandas · D
  
 #### Contact
  
-[LinkedIn](https://www.linkedin.com/in/xabier-albizu-arias) · [xabieralbizu8@gmail.com](mailto:xabieralbizu8@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/xabier-albizu-arias)
  
