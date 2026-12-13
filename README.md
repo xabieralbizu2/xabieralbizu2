@@ -16,7 +16,7 @@ A Qwen3-1.7B agent, trained with SFT and GRPO, that checks whether a product qua
 How much human data stops a model trained on its own outputs from collapsing? We reproduce Fisher–Rao contraction bounds and test them, from exact simulation to TinyStories-33M: the bounds hold but overshoot the real requirement by 10³–10⁸×, because they certify stability rather than fidelity. [Report (PDF)](https://github.com/xabieralbizu2/model-collapse-fisher-rao/blob/master/report/report_MDIA.pdf).
  
 **[Explainable AI on biological data](https://github.com/xabieralbizu2/xAI_BiologicalData)** · *thesis, interpretable ML*
-A reproducible three-layer pipeline that measures how much signal supervised models can extract, whether extant and fossil data are comparable, and what unsupervised analysis reveals about the fossil record.
+A reproducible three-layer pipeline that measures how much signal supervised models can extract, whether extant and fossil data are comparable, and what unsupervised analysis reveals about the fossil record. Associated with a [peer-reviewed paper (Q1)](https://doi.org/10.1016/j.palaeo.2026.114119).
  
 #### Tools
  
